@@ -20,6 +20,15 @@ Six tables: stores, customers, products, orders, order_items, deliveries (8,000 
 - Cancelled gross order value: about Rs 4.13 lakh
 - Repeat rate: 95.7% after an on-time first order, 89.4% after a late one (a link, not proof of cause)
 
+## Results
+**Late rate by store**
+
+![Late rate by store](store_late_rate.webp)
+
+**Late rate by hour**
+
+![Late rate by hour](Hourly_late_rate.webp)
+
 ## Recommendations
 1. Review riders, packing time and distance at the two weak stores
 2. Add capacity from 6 to 10 pm
